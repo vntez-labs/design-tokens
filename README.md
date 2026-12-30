@@ -9,7 +9,7 @@ Add the pinned GitHub tag to your app's `package.json`:
 ```json
 {
   "dependencies": {
-    "@vntez-labs/design-tokens": "github:vntez-labs/design-tokens#v0.1.0"
+    "@vntez-labs/design-tokens": "github:vntez-labs/design-tokens#v0.1.1"
   }
 }
 ```
