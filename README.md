@@ -2,12 +2,26 @@
 
 Shared CSS design tokens for **vntez** (`tokens.css`).
 
-## Usage (Tailwind v4 + shadcn/ui)
+## Install
 
-Keep framework imports in your app's `globals.css`, then import the pinned token file:
+Add the pinned GitHub tag to your app's `package.json`:
 
+```json
+{
+  "dependencies": {
+    "@vntez-labs/design-tokens": "github:vntez-labs/design-tokens#v0.1.0"
+  }
+}
+```
+
+Then install dependencies
+`npm install`
+
+## Usage 
 ```css
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "[https://cdn.jsdelivr.net/gh/hnamhocit/design-tokens@v0.1.0/tokens.css](https://cdn.jsdelivr.net/gh/hnamhocit/design-tokens@v0.1.0/tokens.css)";
+
+@import "@vntez-labs/design-tokens/tokens.css";
+```
